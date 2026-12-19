@@ -1,5 +1,7 @@
 # Sokoban Blitz — fewest-push solver
 
+![Sokoban Blitz](docs/intro.png)
+
 Exact solver for the make.fun *Sokoban Blitz: Fewest-Push Solver in Least
 CPU* brief, built for reuse. For each level in a batch it prints the fewest
 box pushes that put every box on a goal, or `-1` if impossible. Boxes need
